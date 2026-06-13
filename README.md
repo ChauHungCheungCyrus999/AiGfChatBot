@@ -19,7 +19,7 @@ ai-chat-app
 │       │   └── styles.css   # Styles for the chat application
 │       └── js
 │           └── chat.js      # Client-side JavaScript for chat interactions
-├── .env.example             # Template for environment variables
+├── .env            # Template for environment variables
 ├── package.json             # npm configuration file
 └── README.md                # Project documentation
 ```
