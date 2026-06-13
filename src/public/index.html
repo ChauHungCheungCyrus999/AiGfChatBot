@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girl 💕</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="chat-container">
+            <!-- Header -->
+            <div id="chat-header">
+                <div id="avatar-wrapper">
+                    <div id="avatar">🌸</div>
+                    <span id="status-dot"></span>
+                </div>
+                <div id="header-info">
+                    <div id="header-name">Girl</div>
+                    <div id="header-status">Online now ✨</div>
+                </div>
+                <div id="header-hearts">💕</div>
+            </div>
+
+            <!-- Messages -->
+            <div id="chat-messages">
+                <div class="message ai-message">
+                    <div class="sender-label">Girl</div>
+                    <div class="bubble">
+                        Hey! I missed you~ How's your day going? 😊💕
+                        <span class="timestamp"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input -->
+            <form id="chat-form">
+                <input type="text" id="chat-input" placeholder="Message Mia..." autocomplete="off" />
+                <button type="submit" id="send-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="js/chat.js"></script>
+</body>
+</html>
